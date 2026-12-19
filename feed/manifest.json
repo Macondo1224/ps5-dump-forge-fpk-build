@@ -1,11 +1,11 @@
 {
-  "version": "0.6.4-22",
-  "notes": "自动构建自上游 v0.6.4，含飞牛统一网关补丁。产物 x86_64，glibc≤2.36；已校验 Web UI 嵌入与可执行性。",
+  "version": "0.7.0-22",
+  "notes": "自动构建自上游 v0.7.0，含飞牛统一网关补丁。产物 x86_64，glibc≤2.36；已校验 Web UI 嵌入与可执行性。",
   "assets": {
     "x86_64": {
-      "file": "https://ghfast.top/https://github.com/Macondo1224/ps5-dump-forge-fpk-build/releases/download/v0.6.4-22/ps5-dump-forge-x86_64.0.6.4-22",
-      "sha256": "db0ca59848b883450f3706001704bfb81bc655f355c51e86f8ad5bf22e7d239f",
-      "size": 13976568
+      "file": "https://ghfast.top/https://github.com/Macondo1224/ps5-dump-forge-fpk-build/releases/download/v0.7.0-22/ps5-dump-forge-x86_64.0.7.0-22",
+      "sha256": "93a2152ffb79fdf6dac943a6b94e83e7e06ff9f559e1303184cd66121922e38f",
+      "size": 14677112
     }
   }
 }
